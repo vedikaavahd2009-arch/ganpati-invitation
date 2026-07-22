@@ -1,0 +1,68 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff3e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 15px;
+}
+
+.card-container {
+  background: linear-gradient(135deg, #fff8e1, #ffe0b2);
+  border: 3px solid #d84315;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.ganpati-img img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.heading {
+  font-family: 'Rozha One', serif;
+  color: #b71c1c;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.sub-heading {
+  color: #e65100;
+  font-size: 24px;
+  margin-top: 0;
+}
+
+.info-box {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 20px 0;
+  text-align: left;
+  border-left: 4px solid #d84315;
+}
+
+.btn {
+  display: block;
+  background-color: #d84315;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+.share-btn {
+  background-color: #2e7d32;
+}
